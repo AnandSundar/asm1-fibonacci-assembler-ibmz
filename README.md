@@ -408,8 +408,8 @@ Here is what makes me different:
 <div align="center">
 
 [![IBM Z Xplore Badge](https://img.shields.io/badge/IBM%20Z%20Xplore-Advanced%20Certified-blue?style=for-the-badge&logo=ibm)](https://ibmzxplore.influitive.com/)
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
-[![GitHub](https://img.shields.io/badge/More%20Projects%20on%20GitHub-181717?style=for-the-badge&logo=github)](https://github.com/your-username)
+[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/anandsundar96)
+[![GitHub](https://img.shields.io/badge/More%20Projects%20on%20GitHub-181717?style=for-the-badge&logo=github)](https://github.com/anandsundar)
 
 ---
 

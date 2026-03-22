@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="./images/asm1_img1.png" alt="IBM Z Systems" width="120"/>
-
 # 🖥️ ASM1: My First Assembler Program on IBM Z
 
 ### *Built on the world's most powerful and secure computing platform — IBM Z Mainframe*
